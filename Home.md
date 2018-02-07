@@ -10,7 +10,7 @@
 #5 Aggiungere un loop verso la parte interna 
 ![](https://raw.githubusercontent.com/rojinbayat/labmod17_ex1/5c0d1448c00ac0333a75c37524beb6247b5e47a7/img/tutorial/5.png)
 #6 Per creare la rotella, selezionare le facce interne non ancora estruse e con Extrude alzare le facce in modo tale che raggiungano un'altezza superiore alla base appena creata
-https://raw.githubusercontent.com/rojinbayat/labmod17_ex1/5c0d1448c00ac0333a75c37524beb6247b5e47a7/img/tutorial/6.png
+![](https://raw.githubusercontent.com/rojinbayat/labmod17_ex1/5c0d1448c00ac0333a75c37524beb6247b5e47a7/img/tutorial/6.png)
 #7 Aggiungere un loop che tagli orizzontalmente a metà la parte appena estrusa 
 ![](https://raw.githubusercontent.com/rojinbayat/labmod17_ex1/5c0d1448c00ac0333a75c37524beb6247b5e47a7/img/tutorial/7.png)
 #8 Selezionare gli edges che tagliano la parte estrusa orizzontalmente e con il comando Move alzare leggermente gli edges
